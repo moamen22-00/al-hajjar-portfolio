@@ -6,19 +6,30 @@ const projects = {
     titleAr: "مشروع التخرج",
     titleEn: "Graduation Project",
 
+    heroTitleAr: "مشروع التخرج المعد لنيل درجة البكالوريوس بالهندسة المعمارية",
+    heroTitleEn:
+      "Graduation Project Prepared for the Bachelor’s Degree in Architectural Engineering",
+
+    gradeAr: "حاز على علامة B+",
+    gradeEn: "Awarded Grade B+",
+
+    pdf: "/files/graduation-thesis.pdf",
+    pdfLabelAr: "تحميل مذكرة التخرج PDF",
+    pdfLabelEn: "Download Thesis PDF",
+
     categoryAr: "عمارة / إظهار ثلاثي الأبعاد",
     categoryEn: "Architecture / 3D Visualization",
 
     year: "2025",
 
-    headingAr: "تصميم معماري يجمع بين الهوية والفخامة",
-    headingEn: "Architectural design blending identity and luxury",
+    headingAr: "مركز تنمية وتوعية للشباب - باسيليا سيتي - دمشق",
+    headingEn: "Youth Development and Awareness Center - Basilia City - Damascus",
 
     descriptionAr:
-      "مشروع معماري مستوحى من الهوية الإسلامية المعاصرة، يركز على التكوينات الهندسية، الضوء الطبيعي، والتجربة البصرية الهادئة ضمن لغة تصميم حديثة وفاخرة.",
+      "مشروع معماري مستوحى من الهوية الإسلامية المعاصرة، يركز على التكوينات الهندسية، الضوء الطبيعي، والتجربة البصرية الهادئة ضمن لغة تصميم حديثة وفاخرة مع ربط العناصر الدمشقية بالحداثة والانسجام مع المحيط.",
 
     descriptionEn:
-      "An architectural project inspired by contemporary Islamic identity, focusing on geometric compositions, natural light, and a calm visual experience within a modern and refined design language.",
+      "An architectural project inspired by contemporary Islamic identity, focusing on geometric compositions, natural light, and a calm visual experience within a modern and refined design language, while connecting Damascene elements with modernity and harmony with the surrounding context.",
 
     software: ["Revit", "Lumion", "Photoshop"],
 
@@ -33,24 +44,28 @@ const projects = {
   },
 
   factory: {
-    titleAr: "مصنع الحافظ",
+    titleAr: "معمل الحافظ",
     titleEn: "Al-Hafez Factory",
 
-    categoryAr: "إعادة تأهيل وتجميل",
-    categoryEn: "Rehabilitation & Beautification",
+    categoryAr: "إعادة تأهيل وتجميل الواجهة الرئيسية",
+    categoryEn: "Main Facade Rehabilitation & Beautification",
 
-    year: "2024",
+    year: "2026",
 
-    headingAr: "تطوير بصري ومعماري للواجهة الصناعية",
-    headingEn: "Visual and architectural upgrade for an industrial facade",
+    headingAr: "دراسة لواجهة المبنى الرئيسية",
+    headingEn: "Design Study for the Main Building Facade",
 
     descriptionAr:
-      "مشروع إعادة تطوير بصري ومعماري لمعمل صناعي مع معالجة الواجهات، تحسين الهوية البصرية، وإضافة لمسات حديثة للمشهد العمراني.",
+      "مشروع إعادة تطوير بصري ومعماري لواجهة معمل الحافظ و تحسين الهوية البصرية، وإضافة لمسات حديثة للمشهد العمراني بإشراف الاستاذ يحيى الدنان بمكتب Nordic pmc.",
 
     descriptionEn:
-      "A visual and architectural redevelopment project for an industrial facility, focusing on facade treatment, visual identity improvement, and modern additions to the urban scene.",
+      "A visual and architectural redevelopment project for the main facade of Al-Hafez Factory, focusing on improving the visual identity and adding modern touches to the urban scene, under the supervision of Mr. Yahya Al-Danan at Nordic PMC office.",
 
-    software: ["AutoCAD", "Lumion", "Photoshop"],
+    pdf: "/files/al-hafez-factory.pdf",
+    pdfLabelAr: "تحميل ملف معمل الحافظ PDF",
+    pdfLabelEn: "Download Al-Hafez Factory PDF",
+
+    software: ["AutoCAD", "Lumion", "Revit"],
 
     cover: "/projects/factory/cover.jpg",
 
@@ -62,29 +77,33 @@ const projects = {
   },
 
   duplex: {
-    titleAr: "شقق دوبلكس",
-    titleEn: "Duplex Apartments",
+    titleAr: "شقة دوبليكس في مخيم اليرموك",
+    titleEn: "Duplex Apartment in Yarmouk Camp",
 
     categoryAr: "تصميم سكني",
-    categoryEn: "Residential Design",
+    categoryEn: "Residential Interior Design",
 
-    year: "2024",
+    year: "2026",
 
-    headingAr: "تصميم سكني حديث يجمع الراحة والأناقة",
-    headingEn: "Modern residential design combining comfort and elegance",
+    headingAr:
+      "تصميم داخلي لشقة دوبليكس سكنية لزوجين مع طفلهما ضمن منطقة مخيم اليرموك في دمشق، مع إعادة معالجة المساحات الداخلية وتطوير التقسيمات القديمة بما يتناسب مع متطلبات العميل.",
 
-    descriptionAr:
-      "تصميم وحدات سكنية حديثة تجمع بين الراحة والفخامة مع معالجة المساحات الداخلية وتوزيع الوظائف بأسلوب عملي ومعاصر.",
+    headingEn:
+      "Interior design proposal for a duplex apartment designed for a couple and their child in Yarmouk Camp, Damascus, featuring redesigned spatial planning and upgraded interior divisions tailored to the client’s lifestyle and functional needs.",
 
-    descriptionEn:
-      "A modern residential design project combining comfort and elegance, with a focus on interior spatial treatment and functional planning in a practical contemporary style.",
+    pdf: "/files/duplex-apartments.pdf",
+    pdfLabelAr: "تحميل ملف مشروع الدوبليكس PDF",
+    pdfLabelEn: "Download Duplex Project PDF",
 
-    software: ["Revit", "AutoCAD", "Photoshop"],
+    software: ["AutoCAD"],
 
     cover: "/projects/duplex/cover.jpg",
 
     gallery: [
-      "/projects/duplex/cover.jpg",
+      "/projects/duplex/1.jpg",
+      "/projects/duplex/2.jpg",
+      "/projects/duplex/3.jpg",
+      "/projects/duplex/4.jpg",
     ],
   },
 
@@ -95,18 +114,18 @@ const projects = {
     categoryAr: "تصميم داخلي",
     categoryEn: "Interior Design",
 
-    year: "2023",
+    year: "2026",
 
-    headingAr: "فراغ داخلي هادئ بروح روحانية معاصرة",
-    headingEn: "A calm interior space with a contemporary spiritual mood",
+    headingAr: "فراغ داخلي هادئ بروح معاصرة",
+    headingEn: "A Calm Interior Space with a Contemporary Spiritual Mood",
 
     descriptionAr:
-      "تصميم داخلي لغرفة صلاة مدرسية بروح هادئة ولمسات إسلامية حديثة، مع تركيز على الإضاءة والخامات البسيطة والراحة البصرية.",
+      "تصميم نموذج ثابت لمصلى في مدرسة من خلال تحويل صف مدرسي إلى مصلى بمعاير ثابتة مع مقاسات مرنة ويمكن تطبيقها في عدة مدارس والنموذج تم تطبيقاه في مدرسة سامي دروبي ومدرسة الثقفي",
 
     descriptionEn:
       "An interior design project for a school prayer room with a calm atmosphere and modern Islamic touches, focusing on lighting, simple materials, and visual comfort.",
 
-    software: ["3ds Max", "Lumion", "Photoshop"],
+    software: [ "Lumion", "Revit"],
 
     cover: "/projects/prayer/cover.jpg",
 
@@ -114,14 +133,20 @@ const projects = {
       "/projects/prayer/1.jpg",
       "/projects/prayer/2.jpg",
       "/projects/prayer/3.jpg",
+      "/projects/prayer/4.jpg",
+      "/projects/prayer/5.jpg",
+      "/projects/prayer/6.jpg",
     ],
+
+    pdf: "/files/prayer.pdf",
+    pdfLabelAr: "تحميل ملف مشروع غرفة الصلاة PDF",
+    pdfLabelEn: "Download prayer room Project PDF",
   },
 };
 
 export default function ProjectPage({ lang = "ar" }) {
   const { slug } = useParams();
   const project = projects[slug];
-
   const isAr = lang === "ar";
 
   if (!project) {
@@ -142,6 +167,16 @@ export default function ProjectPage({ lang = "ar" }) {
       </main>
     );
   }
+
+  const heroTitle = isAr
+    ? project.heroTitleAr || project.titleAr
+    : project.heroTitleEn || project.titleEn;
+
+  const gradeText = isAr ? project.gradeAr : project.gradeEn;
+
+  const pdfLabel = isAr
+    ? project.pdfLabelAr || "تحميل الملف PDF"
+    : project.pdfLabelEn || "Download PDF";
 
   return (
     <main
@@ -166,22 +201,31 @@ export default function ProjectPage({ lang = "ar" }) {
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-black/50" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
+        <div className="absolute inset-0 bg-black/55" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
 
         <div className="relative z-10 flex h-full items-center justify-center px-6 text-center">
           <motion.div
             initial={{ opacity: 0, y: 70 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2 }}
+            className="max-w-6xl"
           >
             <p className="mb-6 text-sm uppercase tracking-[0.35em] text-[#d7bb88]">
               {isAr ? project.categoryAr : project.categoryEn}
             </p>
 
-            <h1 className="mb-8 text-6xl font-light text-white md:text-8xl">
-              {isAr ? project.titleAr : project.titleEn}
+            <h1 className="mx-auto mb-7 max-w-5xl text-4xl font-light leading-tight text-white md:text-7xl">
+              {heroTitle}
             </h1>
+
+            {gradeText && (
+              <div className="mb-8 flex justify-center">
+                <span className="rounded-full border border-[#c9a56d]/50 bg-[#f6efdf]/15 px-6 py-3 text-sm tracking-[0.12em] text-[#f3dca4] backdrop-blur-xl md:text-base">
+                  {gradeText}
+                </span>
+              </div>
+            )}
 
             <div className="mx-auto h-[2px] w-40 bg-[#c9a56d]" />
           </motion.div>
@@ -194,7 +238,7 @@ export default function ProjectPage({ lang = "ar" }) {
             {isAr ? "نبذة عن المشروع" : "About Project"}
           </p>
 
-          <h2 className="mb-10 text-5xl leading-tight">
+          <h2 className="mb-10 text-4xl leading-tight md:text-5xl">
             {isAr ? project.headingAr : project.headingEn}
           </h2>
 
@@ -260,6 +304,56 @@ export default function ProjectPage({ lang = "ar" }) {
             </motion.div>
           ))}
         </div>
+
+        {project.pdf && (
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="mt-20 flex justify-center"
+          >
+            <a
+              href={project.pdf}
+              download
+              className="
+                group relative overflow-hidden rounded-full
+                border border-[#c9a56d]/40
+                bg-[#12372a]
+                px-10 py-5
+                text-sm uppercase tracking-[0.22em]
+                text-[#f6efdf]
+                shadow-2xl
+                duration-500
+                hover:scale-105
+              "
+            >
+              <span className="relative z-10">{pdfLabel}</span>
+
+              <div
+                className="
+                  absolute inset-0
+                  translate-y-full
+                  bg-[#c9a56d]
+                  duration-500
+                  group-hover:translate-y-0
+                "
+              />
+
+              <span
+                className="
+                  absolute inset-0 z-20
+                  flex items-center justify-center
+                  opacity-0 duration-500
+                  group-hover:opacity-100
+                  text-[#12372a]
+                "
+              >
+                {pdfLabel}
+              </span>
+            </a>
+          </motion.div>
+        )}
       </section>
     </main>
   );

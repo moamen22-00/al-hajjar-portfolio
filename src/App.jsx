@@ -6,13 +6,13 @@ import ProjectPage from "./pages/ProjectPage";
 const content = {
   en: {
     nav: ["About", "Projects", "Skills", "Experience", "Contact"],
-    heroTag: "Architecture • Graphic Design • 3D Visualization",
+    heroTag: "Architecture  ",
     firstName: "Mohammed",
     lastName: "Al Hajjar",
     heroText:
       "Architectural Engineer and Graphic Designer creating modern spaces, visual identities, 3D visualizations, branding and refined design experiences.",
     explore: "Explore Projects",
-    contactStudio: "Contact Studio",
+    contactStudio: "Contact",
     aboutTag: "About",
     aboutTitle: "Designing spaces with identity, depth and soul.",
     aboutText:
@@ -34,13 +34,13 @@ const content = {
 
   ar: {
     nav: ["نبذة", "المشاريع", "المهارات", "الخبرات", "تواصل"],
-    heroTag: "عمارة • تصميم غرافيكي • إظهار ثلاثي الأبعاد",
+    heroTag: "مهندس معماري",
     firstName: "محمد",
     lastName: "الحجّار",
     heroText:
       "مهندس معماري ومصمم غرافيك يعمل على تصميم المساحات الحديثة، الإظهار ثلاثي الأبعاد، البراندينغ، التجارب البصرية الراقية والهويات البصرية.",
     explore: "استعرض المشاريع",
-    contactStudio: "تواصل مع الاستوديو",
+    contactStudio: "تواصل  ",
     aboutTag: "نبذة",
     aboutTitle: "تصميم مساحات تحمل هوية وعمقاً وروحاً.",
     aboutText:
@@ -52,10 +52,10 @@ const content = {
     expTag: "المسار المهني",
     expTitle: "الخبرات العملية",
     contactTag: "تواصل",
-    contactTitle: "لنصنع شيئاً خالداً.",
+    contactTitle: "لنصنع شيئاً مميزاً.",
     contactText:
       "متاح للعمل على الإظهار المعماري، الهوية البصرية، تصميم السوشال ميديا، مشاريع 2D/3D، والمفاهيم البصرية الراقية.",
-    stats: ["التخرج", "مشاريع", "إظهار"],
+    stats: ["سنة التخرج", "مشاريع", "إظهار"],
     whatsapp: "واتساب",
     instagram: "إنستغرام",
   },
@@ -73,7 +73,7 @@ const projects = [
   {
     slug: "factory",
     titleEn: "Al-Hafez Factory",
-    titleAr: "مصنع الحافظ",
+    titleAr: "معمل الحافظ",
     typeEn: "Rehabilitation & Beautification",
     typeAr: "إعادة تأهيل وتجميل",
     image: "/projects/factory.jpg",
@@ -81,7 +81,7 @@ const projects = [
   {
     slug: "duplex",
     titleEn: "Duplex Apartments",
-    titleAr: "شقق دوبلكس",
+    titleAr: " تصميم شقق دوبلكس في مخيم اليروموك",
     typeEn: "Residential Planning / Yarmouk",
     typeAr: "تصميم سكني / اليرموك",
     image: "/projects/duplex.jpg",
@@ -89,7 +89,7 @@ const projects = [
   {
     slug: "prayer",
     titleEn: "School Prayer Room",
-    titleAr: "غرفة الصلاة المدرسية",
+    titleAr: "مصلى في المدرسية",
     typeEn: "Interior Design",
     typeAr: "تصميم داخلي",
     image: "/projects/prayer.jpg",
@@ -487,7 +487,9 @@ function About({ t }) {
             {t.aboutTag}
           </p>
 
-          <h2 className="text-5xl leading-tight md:text-7xl">{t.aboutTitle}</h2>
+          <h2 className="text-5xl leading-tight md:text-7xl">
+            {t.aboutTitle}
+          </h2>
 
           <div className="mt-10 h-[2px] w-40 bg-[#c9a56d]" />
         </motion.div>
@@ -497,12 +499,12 @@ function About({ t }) {
           whileInView={{ opacity: 1, y: 0, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.1 }}
-          className="glass relative overflow-hidden rounded-[3rem] p-10 shadow-2xl md:p-12"
+          className="glass relative overflow-hidden rounded-[3rem] p-8 shadow-2xl md:p-12"
         >
           <motion.div
             animate={{ x: ["-20%", "20%", "-20%"] }}
             transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute inset-0 opacity-[0.12]"
+            className="absolute inset-0 opacity-[0.1]"
           >
             <svg width="120%" height="100%" viewBox="0 0 900 500" fill="none">
               <path d="M40 430H860" stroke="#12372a" strokeWidth="1" />
@@ -515,14 +517,15 @@ function About({ t }) {
           </motion.div>
 
           <div className="relative">
-            <p className="text-xl leading-loose text-[#355d4d] md:text-2xl">
+            <p className="mx-auto max-w-3xl text-center text-xl leading-loose text-[#355d4d] md:text-2xl">
               {t.aboutText}
             </p>
 
-            <div className="mt-10 grid gap-4 sm:grid-cols-3">
+            <div className="my-10 h-[1px] w-full bg-gradient-to-r from-transparent via-[#c9a56d]/40 to-transparent" />
+
+            <div className="grid gap-5 sm:grid-cols-2">
               <Stat number="2025" label={t.stats[0]} />
-              <Stat number="4+" label={t.stats[1]} />
-              <Stat number="3D" label={t.stats[2]} />
+              <Stat number="7+" label={t.stats[1]} />
             </div>
           </div>
         </motion.div>
@@ -533,12 +536,17 @@ function About({ t }) {
 
 function Stat({ number, label }) {
   return (
-    <div className="rounded-3xl border border-[#12372a]/10 bg-[#f5efe2]/70 p-5 text-center">
-      <h3 className="text-3xl text-[#12372a]">{number}</h3>
-      <p className="mt-2 text-sm uppercase tracking-[0.2em] text-[#9f7135]">
+    <motion.div
+      whileHover={{ y: -6, scale: 1.02 }}
+      transition={{ duration: 0.35 }}
+      className="rounded-[2rem] border border-[#c9a56d]/25 bg-[#f6efdf]/65 p-8 text-center shadow-lg backdrop-blur-xl"
+    >
+      <h3 className="text-5xl font-light text-[#12372a]">{number}</h3>
+
+      <p className="mt-4 text-sm tracking-[0.2em] text-[#9f7135]">
         {label}
       </p>
-    </div>
+    </motion.div>
   );
 }
 
