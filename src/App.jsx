@@ -81,7 +81,7 @@ const projects = [
   {
     slug: "duplex",
     titleEn: "Duplex Apartments",
-    titleAr: " تصميم شقق دوبلكس في مخيم اليروموك",
+    titleAr: " تصميم شقة دوبلكس في مخيم اليروموك",
     typeEn: "Residential Planning / Yarmouk",
     typeAr: "تصميم سكني / اليرموك",
     image: "/projects/duplex.jpg",
@@ -89,7 +89,7 @@ const projects = [
   {
     slug: "prayer",
     titleEn: "School Prayer Room",
-    titleAr: "مصلى في المدرسية",
+    titleAr: "مصلى في المدرسة",
     typeEn: "Interior Design",
     typeAr: "تصميم داخلي",
     image: "/projects/prayer.jpg",
